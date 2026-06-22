@@ -9,7 +9,7 @@
 | project | description | stack |
 |---------|-------------|-------|
 | **i18nizer** | AI CLI for i18n automation in React/Next.js | TypeScript · AST · LLMs |
-| **Removerized** | AI background remover · 600+ ⭐ · 2nd place DevHunt | Next.js · ONNX |
+| **Removerized** | AI background remover · 1.5k+ ⭐ · 2nd place DevHunt | Next.js · ONNX |
 | **Karbonized** | Visual editor for code & device mockups | React · Electron · PWA |
 
 ---
